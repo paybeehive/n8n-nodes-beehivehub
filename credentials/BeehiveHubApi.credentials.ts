@@ -10,7 +10,7 @@ export class BeehiveHubApi implements ICredentialType {
 	name = 'beehiveHubApi';
 	displayName = 'BeehiveHub API';
 	icon: Icon = 'file:../nodes/BeehiveHub/beehive.svg';
-	documentationUrl = 'https://paybeehive.readme.io/reference/introducao';
+	documentationUrl = 'https://docs.beehivehub.io';
 
 	properties: INodeProperties[] = [
 		{

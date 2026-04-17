@@ -135,7 +135,7 @@ This node is flagged as `usableAsTool`, so it can be used as a tool by n8n AI Ag
 
 ## Resources
 
-- [paybeehive API Documentation](https://paybeehive.readme.io/reference/introducao)
+- [paybeehive API Documentation](https://docs.beehivehub.io/)
 - [n8n Community Nodes documentation](https://docs.n8n.io/integrations/community-nodes/)
 - [n8n Community Forum](https://community.n8n.io/)
 
